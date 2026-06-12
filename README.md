@@ -28,7 +28,7 @@ Characteristic #9;I (28318992);0x3ffbb64c;0;1
   
   
 
-Then, when configuring the device with the assigned device_id (from config.cpp, whatever you set it for there) for this ESP8266, you should place a proper parser data disposition JSON object in its parsed data disposition. This is the JSON that I came up with that works for SolArk inverters:
+Then, when configuring the device with the assigned device_id (from config.cpp, whatever you set it for there) for this ESP8266, you should place a proper parser data disposition JSON object in its parsed data disposition. The data disposion system knows only about the ordinal position of data coming from the initial serial parser, and those positions are referred to by XML-like tags where the tag name is the integer value of that ordinal position. This is the JSON that I came up with that works for SolArk inverters:
 
 
 ```
